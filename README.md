@@ -42,3 +42,8 @@ Realiza o processamento completo dos boletos do Banco do Brasil:
 - Copiar airflow_settings.yaml.sample para airflow_settings.yaml
 - Preencher as variáveis de que estão vazias com dados obtidos no BB Developers e numeros de conta e agência
 - Indicar a url onde será feito post com a lista de boletos, no sample vem "https://127.0.0.1/boletos", podendo ser uma lista
+- Executar:
+```bash
+astro dev start
+```
+- Acessar "https://localhost:8080/" com usuário admin e senha admin.
