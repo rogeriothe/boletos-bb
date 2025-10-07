@@ -1,0 +1,30 @@
+airflow:
+  connections:
+    - conn_id: boletos_bb
+      conn_type: postgres
+      conn_host: postgres
+      conn_schema: boletos_bb_prod
+      conn_login: postgres
+      conn_password: postgres
+      conn_port: 5432
+      conn_uri: ""
+      conn_extra: {}
+  variables:
+    - variable_name: bb_base_url
+      variable_value: https://api.bb.com.br/cobrancas/v2/boletos
+    - variable_name: bb_client_id
+      variable_value: 
+    - variable_name: bb_client_secret
+      variable_value: 
+    - variable_name: bb_token_url
+      variable_value: https://oauth.bb.com.br/oauth/token
+    - variable_name: endpoints_baixa
+      variable_value: '[{"url": "https://127.0.0.1/boletos", "token": "token123"}]'
+    - variable_name: bb_agencia_beneficiario
+      variable_value: ""
+    - variable_name: bb_conta_beneficiario
+      variable_value: ""
+    - variable_name: bb_dev_app_key
+      variable_value: 
+    - variable_name: bb_dias_para_retorno
+      variable_value: "60"
